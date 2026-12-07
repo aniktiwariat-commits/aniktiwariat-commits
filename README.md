@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**aniktiwariat-commits/aniktiwariat-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anik 👋
 
-Here are some ideas to get you started:
+### B.Tech Computer Science Student | AI & ML Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student interested in technology, software development, and innovation.
+
+I'm currently building my programming fundamentals and learning how to become a better developer.
+
+### 🎯 Current Focus
+- Learning C++ programming.
+- Learning Git and GitHub.
+- Exploring Artificial Intelligence and Machine Learning.
+- Preparing for open-source contributions.
+
+### 🛠️ Currently Learning
+- C++
+- Git
+- GitHub
+- Problem Solving
+
+### 🚀 Goals
+- Strengthen my programming fundamentals.
+- Build practical software projects.
+- Contribute to open-source projects.
+- Grow as a software developer.
+
+### 📫 Connect with Me
+- GitHub: [@aniktiwariat-commits](https://github.com/aniktiwariat-commits)
+
+---
+⭐ Thanks for visiting my profile!
